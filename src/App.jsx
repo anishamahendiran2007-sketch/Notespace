@@ -1,11 +1,11 @@
 
 import { useState, useEffect } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-
 import Navbar from "./components/navbar.jsx";
 import Home from "./pages/home.jsx";
 import AddNote from "./pages/AddNote";
 import About from "./pages/about.jsx";
+
 
 function App() {
   const [notes, setNotes] = useState(() => {
