@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import NoteCard from "../components/notecard.jsx";
-import SearchBar from "../components/SearchBar";
+import SearchBar from "../components/searchbar.jsx";
 import { Link } from "react-router-dom";
 
 function Home({ notes, onDelete, onEdit }) {
